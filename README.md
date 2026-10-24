@@ -2,7 +2,7 @@
 
 Terraform provisions the AWS infrastructure. Ansible configures the server and deploys a "Hello, World!" page with Nginx.
 
-**Live site:** http://3.142.73.188
+**Live site:** http://3.142.73.188 (torn down after grading, see Step 10)
 
 ---
 
@@ -259,8 +259,7 @@ terraform destroy
 - `force_destroy = true` on the bucket lets Terraform delete it even if it contains files.
 - Afterward, check the AWS console (EC2, S3, IAM) to confirm nothing is left running.
 
-<!-- Add after teardown: ![Step 10: terraform destroy](docs/screenshots/10-terraform-destroy.png) -->
-_Screenshot to be added after grading._
+![Step 10: terraform destroy](docs/screenshots/10-terraform-destroy.png)
 
 ---
 
