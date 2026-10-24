@@ -1,0 +1,19 @@
+---
+- name: Install Nginx
+  ansible.builtin.dnf:
+    name: nginx
+    state: present
+
+- name: Deploy the Hello World page
+  ansible.builtin.template:
+    src: index.html.j2
+    dest: "{{ nginx_web_root }}/index.html"
+    owner: root
+    group: root
+    mode: "0644"
+
+- name: Start Nginx and enable it on boot
+  ansible.builtin.service:
+    name: nginx
+    state: started
+    enabled: true
