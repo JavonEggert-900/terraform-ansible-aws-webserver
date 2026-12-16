@@ -1,4 +1,6 @@
-# Tech Challenge 3: Terraform + Ansible on AWS
+# Tech Challenge 3: Terraform Ansible AWS Webserver
+
+Built as Tech Challenge 3 for the Course Careers cloud engineering bootcamp.
 
 Terraform provisions the AWS infrastructure. Ansible configures the server and deploys a "Hello, World!" page with Nginx.
 
@@ -6,21 +8,21 @@ Terraform provisions the AWS infrastructure. Ansible configures the server and d
 
 ---
 
-## Table of Contents
+## Table Of Contents
 
 - [What Gets Built](#what-gets-built)
 - [Repository Structure](#repository-structure)
 - [Prerequisites](#prerequisites)
 - **Deployment Steps**
-  - [Step 1: Verify the Toolchain](#step-1-verify-the-toolchain)
+  - [Step 1: Verify The Toolchain](#step-1-verify-the-toolchain)
   - [Step 2: Initialize Terraform](#step-2-initialize-terraform)
-  - [Step 3: Preview the Infrastructure](#step-3-preview-the-infrastructure)
-  - [Step 4: Provision the Infrastructure](#step-4-provision-the-infrastructure)
-  - [Step 5: Test the Ansible Connection](#step-5-test-the-ansible-connection)
-  - [Step 6: Configure the Web Server](#step-6-configure-the-web-server)
+  - [Step 3: Preview The Infrastructure](#step-3-preview-the-infrastructure)
+  - [Step 4: Provision The Infrastructure](#step-4-provision-the-infrastructure)
+  - [Step 5: Test The Ansible Connection](#step-5-test-the-ansible-connection)
+  - [Step 6: Configure The Web Server](#step-6-configure-the-web-server)
   - [Step 7: Confirm Idempotency](#step-7-confirm-idempotency)
-  - [Step 8: Verify the Live Website](#step-8-verify-the-live-website)
-  - [Step 9: Verify the Resources in AWS](#step-9-verify-the-resources-in-aws)
+  - [Step 8: Verify The Live Website](#step-8-verify-the-live-website)
+  - [Step 9: Verify The Resources In AWS](#step-9-verify-the-resources-in-aws)
   - [Step 10: Tear Down](#step-10-tear-down)
 - [Terraform Code Explained](#terraform-code-explained)
 - [Ansible Code Explained](#ansible-code-explained)
@@ -98,7 +100,7 @@ Built and run on macOS.
 
 ## Deployment Steps
 
-### Step 1: Verify the Toolchain
+### Step 1: Verify The Toolchain
 
 Confirm every tool is installed and AWS credentials work before touching any code.
 
@@ -142,7 +144,7 @@ terraform init
 
 ---
 
-### Step 3: Preview the Infrastructure
+### Step 3: Preview The Infrastructure
 
 Check the code, then preview exactly what will be created. Nothing is built yet.
 
@@ -158,7 +160,7 @@ terraform plan
 
 ---
 
-### Step 4: Provision the Infrastructure
+### Step 4: Provision The Infrastructure
 
 Create the resources in AWS.
 
@@ -174,7 +176,7 @@ terraform apply
 
 ---
 
-### Step 5: Test the Ansible Connection
+### Step 5: Test The Ansible Connection
 
 Confirm Ansible can reach and log into the server before running the playbook.
 
@@ -191,7 +193,7 @@ ansible webservers -m ping
 
 ---
 
-### Step 6: Configure the Web Server
+### Step 6: Configure The Web Server
 
 Run the playbook to install Nginx and deploy the page.
 
@@ -221,7 +223,7 @@ ansible-playbook site.yml
 
 ---
 
-### Step 8: Verify the Live Website
+### Step 8: Verify The Live Website
 
 Open the site in a browser:
 
@@ -234,7 +236,7 @@ Open the site in a browser:
 
 ---
 
-### Step 9: Verify the Resources in AWS
+### Step 9: Verify The Resources In AWS
 
 Confirm the instance in the AWS console (EC2 > Instances, region us-east-2).
 
